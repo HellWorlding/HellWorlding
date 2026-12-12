@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif"><defs><marker id="a3A4050" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3A4050"/></marker><marker id="aD64545" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#D64545"/></marker><marker id="a2E9E5B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2E9E5B"/></marker><marker id="a3D6FD9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3D6FD9"/></marker><marker id="aC98A1B" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#C98A1B"/></marker><marker id="a5A6170" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5A6170"/></marker></defs><rect width="1600" height="900" fill="#FFFFFF"/>
+<defs>
+  <filter id="sh" x="-10%" y="-10%" width="120%" height="135%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#12302c" flood-opacity=".13"/></filter>
+  <marker id="acc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="4" markerHeight="4" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#0d6e64"/></marker>
+  <pattern id="dots" width="40" height="40" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="2" fill="#8fbbb4" opacity=".35"/></pattern>
+</defs>
+<rect width="1600" height="900" fill="#e2f1ee"/><rect width="1600" height="900" fill="url(#dots)"/>
+<text x="90" y="150" style="font-family:ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;font-size:30px;fill:#0d6e64;letter-spacing:.14em;font-weight:600">TRUSTA-MARKET</text>
+<text x="90" y="236" style="font-size:76px;fill:#12302c;text-anchor:start;font-weight:800">검수 기반 중고거래</text>
+<text x="90" y="296" style="font-size:34px;fill:#5a716d;text-anchor:start;font-weight:500">서비스 8개 MSA</text>
+<rect x="370" y="258" width="470" height="54" rx="27" fill="#FFFFFF" stroke="#0d6e64" stroke-width="4"/>
+<text x="398" y="296" style="font-size:30px;fill:#12302c;text-anchor:start;font-weight:700">GKE · Kafka 인프라</text>
+<rect x="724" y="263" width="100" height="44" rx="22" fill="#0d6e64" stroke="#FFFFFF" stroke-width="4"/>
+<text x="774" y="295" style="font-size:27px;fill:#FFFFFF;text-anchor:middle;font-weight:800">담당</text>
+<path d="M1180,206 L1260,206" stroke="#0d6e64" stroke-width="6"/>
+<text x="1280" y="218" style="font-size:30px;fill:#5a716d;text-anchor:start;font-weight:500">동기 호출</text>
+<path d="M1180,262 L1260,262" stroke="#0d6e64" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round"/>
+<text x="1280" y="274" style="font-size:30px;fill:#5a716d;text-anchor:start;font-weight:500">이벤트 (Kafka)</text>
+<rect x="90" y="400" width="180" height="200" rx="26" fill="#FFFFFF" stroke="#8fbbb4" stroke-width="2.5" filter="url(#sh)"/>
+<g transform="translate(146.0,436) scale(2.8333333333333335)" fill="none" stroke="#0d6e64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="6"/><path d="M16 16l5 5"/></g>
+<text x="180.0" y="560" style="font-size:44px;fill:#12302c;text-anchor:middle;font-weight:700">검수</text>
+<rect x="420" y="400" width="180" height="200" rx="26" fill="#FFFFFF" stroke="#8fbbb4" stroke-width="2.5" filter="url(#sh)"/>
+<g transform="translate(476.0,436) scale(2.8333333333333335)" fill="none" stroke="#0d6e64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7l9-4 9 4v10l-9 4-9-4zM3 7l9 4 9-4M12 11v10"/></g>
+<text x="510.0" y="560" style="font-size:44px;fill:#12302c;text-anchor:middle;font-weight:700">상품</text>
+<rect x="1250" y="330" width="260" height="100" rx="26" fill="#FFFFFF" stroke="#8fbbb4" stroke-width="2.5" filter="url(#sh)"/>
+<g transform="translate(1276,352.0) scale(2.3333333333333335)" fill="none" stroke="#0d6e64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h11v10H2zM13 10h4l3 3v3h-7z"/><circle cx="6" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></g>
+<text x="1354" y="395.0" style="font-size:42px;fill:#12302c;text-anchor:start;font-weight:700">배송</text>
+<rect x="1250" y="465" width="260" height="100" rx="26" fill="#FFFFFF" stroke="#8fbbb4" stroke-width="2.5" filter="url(#sh)"/>
+<g transform="translate(1276,487.0) scale(2.3333333333333335)" fill="none" stroke="#0d6e64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M3 7h16a2 2 0 012 2v9a2 2 0 01-2 2H3zM3 7V5a1 1 0 011-1h12M15.5 13.5h2"/></g>
+<text x="1354" y="530.0" style="font-size:42px;fill:#12302c;text-anchor:start;font-weight:700">지갑</text>
+<rect x="1250" y="600" width="260" height="100" rx="26" fill="#FFFFFF" stroke="#0d6e64" stroke-width="5" filter="url(#sh)"/>
+<g transform="translate(1276,622.0) scale(2.3333333333333335)" fill="none" stroke="#0d6e64" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15zM10 20a2 2 0 004 0"/></g>
+<text x="1354" y="665.0" style="font-size:42px;fill:#12302c;text-anchor:start;font-weight:700">알림</text>
+<rect x="1394" y="578" width="100" height="44" rx="22" fill="#0d6e64" stroke="#FFFFFF" stroke-width="4"/>
+<text x="1444" y="610" style="font-size:27px;fill:#FFFFFF;text-anchor:middle;font-weight:800">담당</text>
+<rect x="760" y="330" width="320" height="370" rx="30" fill="#0d6e64" filter="url(#sh)"/>
+<g transform="translate(790,364) scale(3.0)" fill="none" stroke="#FFFFFF" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></g>
+<rect x="936" y="368" width="114" height="50" rx="25" fill="#FFFFFF"/>
+<text x="993" y="404" style="font-size:30px;fill:#0d6e64;text-anchor:middle;font-weight:800">담당</text>
+<text x="790" y="560" style="font-size:52px;fill:#FFFFFF;text-anchor:start;font-weight:800">주문 서비스</text>
+<text x="790" y="610" style="font-size:28px;fill:#cfe9e4;text-anchor:start;font-weight:500">결제 · 상태 · 이벤트</text>
+<path d="M408,465 L282,465" fill="none" stroke="#0d6e64" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" marker-end="url(#acc)"/>
+<text x="345.0" y="451" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">검수 요청</text>
+<path d="M282,535 L408,535" fill="none" stroke="#0d6e64" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" marker-end="url(#acc)"/>
+<text x="345.0" y="521" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">검수 완료</text>
+<path d="M748,465 L612,465" fill="none" stroke="#0d6e64" stroke-width="6" marker-end="url(#acc)"/>
+<text x="680.0" y="451" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">상품 조회</text>
+<path d="M748,535 L612,535" fill="none" stroke="#0d6e64" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" marker-end="url(#acc)"/>
+<text x="680.0" y="521" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">품절 처리</text>
+<path d="M1092,356 L1238,356" fill="none" stroke="#0d6e64" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" marker-end="url(#acc)"/>
+<text x="1165.0" y="342" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">결제 완료</text>
+<path d="M1238,402 L1092,402" fill="none" stroke="#0d6e64" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" marker-end="url(#acc)"/>
+<text x="1165.0" y="388" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">배송 완료</text>
+<path d="M1092,491 L1238,491" fill="none" stroke="#0d6e64" stroke-width="6" marker-end="url(#acc)"/>
+<text x="1165.0" y="477" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">포인트 차감</text>
+<path d="M1092,537 L1238,537" fill="none" stroke="#0d6e64" stroke-width="6" stroke-dasharray="4 14" stroke-linecap="round" marker-end="url(#acc)"/>
+<text x="1165.0" y="523" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">정산 요청</text>
+<path d="M1092,656 L1238,656" fill="none" stroke="#0d6e64" stroke-width="6" marker-end="url(#acc)"/>
+<text x="1165.0" y="642" style="font-size:24px;fill:#12302c;text-anchor:middle;font-weight:600">결제 경보</text>
+<path d="M180,614 L180,760" stroke="#8fbbb4" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/>
+<path d="M510,614 L510,760" stroke="#8fbbb4" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/>
+<path d="M920,714 L920,760" stroke="#8fbbb4" stroke-width="4" stroke-dasharray="3 10" stroke-linecap="round"/>
+<rect x="90" y="760" width="1420" height="96" rx="26" fill="#12302c" filter="url(#sh)"/>
+<text x="134" y="824" style="font-size:46px;fill:#FFFFFF;text-anchor:start;font-weight:800">공통 모듈</text>
+<rect x="346" y="783" width="158" height="50" rx="25" fill="none" stroke="#7fb8ae" stroke-width="2.5"/>
+<text x="425" y="818" style="font-family:ui-monospace, 'SFMono-Regular', Menlo, Consolas, monospace;font-size:28px;fill:#bfe3dc;text-anchor:middle">common</text>
+<rect x="524" y="786" width="100" height="44" rx="22" fill="#FFFFFF" stroke="#FFFFFF" stroke-width="4"/>
+<text x="574" y="818" style="font-size:27px;fill:#0d6e64;text-anchor:middle;font-weight:800">담당</text>
+<text x="1466" y="821" style="font-size:30px;fill:#bfe3dc;text-anchor:end;font-weight:500">응답 · 예외 · 호출 설정 · 보안을 모든 서비스에</text>
+</svg>

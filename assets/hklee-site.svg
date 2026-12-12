@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2E7D6F"/></marker>
+<pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#C7E2DC"/></pattern>
+<filter id="sh" x="-10%" y="-10%" width="120%" height="135%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0B3B33" flood-opacity=".12"/></filter>
+</defs>
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<rect width="1600" height="900" fill="url(#dots)" opacity=".55"/>
+
+<text x="92" y="146" style="font-size:26px;fill:#2E7D6F;font-weight:800;letter-spacing:6px">HKLEE.SITE</text>
+<text x="90" y="228" style="font-size:72px;fill:#12302C;font-weight:800">이현규 프로필 페이지</text>
+<text x="92" y="286" style="font-size:26px;fill:#4F5D5A;font-weight:500">지식 금고의 공개 문서로 답하는 면접 챗봇과 포트폴리오 — 1인 기획 · 운영</text>
+
+<!-- 왼쪽: 원천 -->
+<rect x="110" y="380" width="360" height="120" rx="18" fill="#FFFFFF" stroke="#9CCFC4" stroke-width="3" filter="url(#sh)"/>
+<text x="290" y="436" style="font-size:34px;fill:#12302C;text-anchor:middle;font-weight:700">지식 금고</text>
+<text x="290" y="468" style="font-size:20px;fill:#4F5D5A;text-anchor:middle;font-weight:500">옵시디언 · 공개 표시만</text>
+<rect x="110" y="560" width="360" height="120" rx="18" fill="#FFFFFF" stroke="#9CCFC4" stroke-width="3" filter="url(#sh)"/>
+<text x="290" y="616" style="font-size:34px;fill:#12302C;text-anchor:middle;font-weight:700">공개 추출 · 색인</text>
+<text x="290" y="648" style="font-size:20px;fill:#4F5D5A;text-anchor:middle;font-weight:500">금지어 검사 → 임베딩</text>
+<line x1="290" y1="500" x2="290" y2="552" stroke="#2E7D6F" stroke-width="4" marker-end="url(#ar)"/>
+<line x1="470" y1="620" x2="590" y2="560" stroke="#2E7D6F" stroke-width="4" marker-end="url(#ar)"/>
+
+<!-- 가운데: 사이트 -->
+<rect x="600" y="400" width="400" height="260" rx="22" fill="#1F6F62" filter="url(#sh)"/>
+<text x="800" y="470" style="font-size:26px;fill:#BDE7DE;text-anchor:middle;font-weight:800">사이트</text>
+<text x="800" y="538" style="font-size:46px;fill:#FFFFFF;text-anchor:middle;font-weight:800">면접 챗봇</text>
+<text x="800" y="598" style="font-size:26px;fill:#E3F4F0;text-anchor:middle;font-weight:600">포트폴리오 · 근거 기반 답변</text>
+
+<!-- 오른쪽: 회원·연락 -->
+<line x1="1000" y1="470" x2="1120" y2="430" stroke="#2E7D6F" stroke-width="4" marker-end="url(#ar)"/>
+<line x1="1000" y1="590" x2="1120" y2="630" stroke="#2E7D6F" stroke-width="4" marker-end="url(#ar)"/>
+<rect x="1130" y="360" width="360" height="120" rx="18" fill="#FFFFFF" stroke="#9CCFC4" stroke-width="3" filter="url(#sh)"/>
+<text x="1310" y="416" style="font-size:34px;fill:#12302C;text-anchor:middle;font-weight:700">로그인 · 계정</text>
+<text x="1310" y="448" style="font-size:20px;fill:#4F5D5A;text-anchor:middle;font-weight:500">이메일 코드 · 구글 · 한도</text>
+<rect x="1130" y="580" width="360" height="120" rx="18" fill="#FFFFFF" stroke="#9CCFC4" stroke-width="3" filter="url(#sh)"/>
+<text x="1310" y="636" style="font-size:34px;fill:#12302C;text-anchor:middle;font-weight:700">연락 폼</text>
+<text x="1310" y="668" style="font-size:20px;fill:#4F5D5A;text-anchor:middle;font-weight:500">DB 저장 → 디스코드 알림</text>
+
+<!-- 아래 띠 -->
+<rect x="110" y="760" width="1380" height="70" rx="16" fill="#EAF6F3" stroke="#C7E2DC" stroke-width="2"/>
+<text x="800" y="806" style="font-size:24px;fill:#1F6F62;text-anchor:middle;font-weight:700">Next.js 16 · Supabase(RLS · pgvector · pg_cron) · OpenAI · Vercel · GitHub Actions</text>
+</svg>

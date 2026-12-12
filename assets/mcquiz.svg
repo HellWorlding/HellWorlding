@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', 'Malgun Gothic', sans-serif"><defs><marker id="m3A4050" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3A4050"/></marker><marker id="m3D6FD9" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#3D6FD9"/></marker><marker id="m2B8ACB" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#2B8ACB"/></marker><marker id="m1B3F8F" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1B3F8F"/></marker><marker id="m5B9BF0" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#5B9BF0"/></marker><marker id="m1E4FB8" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1E4FB8"/></marker></defs>
+<rect width="1600" height="900" fill="#FFFFFF"/>
+<defs><pattern id="dots" width="28" height="28" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.6" fill="#C9D6F3"/></pattern><filter id="sh" x="-10%" y="-10%" width="120%" height="135%"><feDropShadow dx="0" dy="8" stdDeviation="10" flood-color="#0A1F4D" flood-opacity=".12"/></filter></defs>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="#EEF3FF" stroke="none" stroke-width="1.6"/>
+<rect x="0" y="0" width="1600" height="900" rx="0" fill="url(#dots)" stroke="none" stroke-width="1.6"/>
+<text x="92" y="146" style="font-size:26px;fill:#3D6FD9;font-weight:800;letter-spacing:6px">MCQUIZ</text>
+<text x="90" y="228" style="font-size:72px;fill:#1B2A4A;text-anchor:start;font-weight:800">객관식 학습 서비스</text>
+<text x="92" y="286" style="font-size:26px;fill:#4F5D75;text-anchor:start;font-weight:500">문제 파일을 올리면 바로 퀴즈, 틀린 것은 다시 문항으로 — 1인 기획 · 운영</text>
+<line x1="1180" y1="206" x2="1256" y2="206" stroke="#3D6FD9" stroke-width="5"/>
+<text x="1276" y="214" style="font-size:22px;fill:#4F5D75;text-anchor:start;font-weight:400">문항 흐름</text>
+<line x1="1180" y1="262" x2="1256" y2="262" stroke="#3D6FD9" stroke-width="5" stroke-dasharray="8 9"/>
+<text x="1276" y="270" style="font-size:22px;fill:#4F5D75;text-anchor:start;font-weight:400">오답 → 재생성</text>
+<rect x="92" y="372" width="380" height="112" rx="26" fill="#FFFFFF" stroke="#8FB3F5" stroke-width="3" filter="url(#sh)"/>
+<path d="M 136.4 404.6 L 158.24 404.6 L 167.6 413.96 L 167.6 451.4 L 136.4 451.4 Z" fill="#3D6FD9"/><rect x="141.6" y="422.8" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/><rect x="141.6" y="430.6" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/><rect x="141.6" y="438.4" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/>
+<text x="304.0" y="440.0" style="font-size:34px;fill:#1B2A4A;text-anchor:middle;font-weight:700">문제 파일</text>
+<text x="282" y="466" style="font-size:20px;fill:#4F5D75;text-anchor:middle;font-weight:500">JSON · 마크다운 · PDF</text>
+<rect x="92" y="512" width="380" height="112" rx="26" fill="#FFFFFF" stroke="#8FB3F5" stroke-width="3" filter="url(#sh)"/>
+<path d="M 136.4 544.6 L 158.24 544.6 L 167.6 553.96 L 167.6 591.4 L 136.4 591.4 Z" fill="#3D6FD9"/><rect x="141.6" y="562.8" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/><rect x="141.6" y="570.6" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/><rect x="141.6" y="578.4" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/>
+<text x="304.0" y="580.0" style="font-size:34px;fill:#1B2A4A;text-anchor:middle;font-weight:700">강의 자료 · 교재</text>
+<text x="282" y="606" style="font-size:20px;fill:#4F5D75;text-anchor:middle;font-weight:500">조각 → 임베딩 (RAG)</text>
+<rect x="630" y="352" width="340" height="292" rx="30" fill="#3D6FD9" filter="url(#sh)"/>
+<circle cx="700" cy="420" r="30" fill="#FFFFFF"/><path d="M 684 421 L 695 432 L 717 408" fill="none" stroke="#3D6FD9" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="816" y="392" width="124" height="52" rx="26" fill="#FFFFFF"/>
+<text x="878" y="427" style="font-size:28px;fill:#3D6FD9;text-anchor:middle;font-weight:800">1인</text>
+<text x="800" y="538" style="font-size:50px;fill:#FFFFFF;text-anchor:middle;font-weight:800">퀴즈 · 모의고사</text>
+<text x="800" y="592" style="font-size:24px;fill:#EAF0FF;text-anchor:middle;font-weight:600">즉시 채점 · 제한 시간 · OMR</text>
+<rect x="1128" y="372" width="380" height="112" rx="26" fill="#FFFFFF" stroke="#8FB3F5" stroke-width="3" filter="url(#sh)"/>
+<path d="M 1172.4 404.6 L 1194.24 404.6 L 1203.6 413.96 L 1203.6 451.4 L 1172.4 451.4 Z" fill="#3D6FD9"/><rect x="1177.6" y="422.8" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/><rect x="1177.6" y="430.6" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/><rect x="1177.6" y="438.4" width="20.8" height="3.12" rx="1.04" fill="#FFFFFF"/>
+<text x="1340.0" y="440.0" style="font-size:34px;fill:#1B2A4A;text-anchor:middle;font-weight:700">저장함 · 회독</text>
+<text x="1318" y="466" style="font-size:20px;fill:#4F5D75;text-anchor:middle;font-weight:500">틀린 것만 다시, 몇 바퀴</text>
+<rect x="1128" y="512" width="380" height="112" rx="26" fill="#FFFFFF" stroke="#8FB3F5" stroke-width="3" filter="url(#sh)"/>
+<line x1="1188.0" y1="544.6" x2="1188.0" y2="555.0" stroke="#3D6FD9" stroke-width="4.16"/><circle cx="1188.0" cy="545.12" r="3.6400000000000006" fill="#3D6FD9"/><rect x="1169.8" y="555.0" width="36.4" height="28.6" rx="6.24" fill="#3D6FD9"/><circle cx="1180.72" cy="568.0" r="4.16" fill="#FFFFFF"/><circle cx="1195.28" cy="568.0" r="4.16" fill="#FFFFFF"/><rect x="1179.16" y="575.28" width="17.68" height="3.6400000000000006" rx="1.56" fill="#FFFFFF"/>
+<text x="1340.0" y="580.0" style="font-size:34px;fill:#1B2A4A;text-anchor:middle;font-weight:700">근거 · AI 튜터</text>
+<text x="1318" y="606" style="font-size:20px;fill:#4F5D75;text-anchor:middle;font-weight:500">자료 근거로만 답 · 외부 AI(MCP)</text>
+<path d="M 472 428 L 624 460" stroke="#3D6FD9" stroke-width="6" stroke-linecap="round" marker-end="url(#m3D6FD9)"/>
+<path d="M 472 568 L 624 536" stroke="#3D6FD9" stroke-width="6" stroke-linecap="round" marker-end="url(#m3D6FD9)"/>
+<path d="M 970 460 L 1122 428" stroke="#3D6FD9" stroke-width="6" stroke-linecap="round" marker-end="url(#m3D6FD9)"/>
+<path d="M 970 536 L 1122 568" stroke="#3D6FD9" stroke-width="6" stroke-linecap="round" marker-end="url(#m3D6FD9)"/>
+<path d="M 1318 624 L 1318 690 L 800 690 L 800 650" fill="none" stroke="#3D6FD9" stroke-width="5" stroke-dasharray="9 10" marker-end="url(#m3D6FD9)"/>
+<text x="1060" y="680" style="font-size:20px;fill:#3D6FD9;text-anchor:middle;font-weight:700">틀린 문항 → 변형 문항 → 다시 풀기</text>
+<rect x="92" y="722" width="1416" height="106" rx="30" fill="#1B2A4A" filter="url(#sh)"/>
+<text x="130" y="788" style="font-size:40px;fill:#FFFFFF;text-anchor:start;font-weight:800">권한 · 비용은 DB 가 결정</text>
+<rect x="602" y="748" width="330" height="54" rx="27" fill="none" stroke="#8FB3F5" stroke-width="3"/>
+<text x="767" y="784" style="font-size:24px;fill:#FFFFFF;text-anchor:middle;font-family:ui-monospace, Menlo, monospace">RLS · pgvector · MCP</text>
+<text x="1470" y="788" style="font-size:26px;fill:#DCE6FB;text-anchor:end;font-weight:600">문항 8,800여 · 과목 7</text>
+</svg>

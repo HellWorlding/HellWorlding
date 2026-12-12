@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 240" width="1280" height="240" font-family="'SF Mono', Menlo, Consolas, 'D2Coding', 'Apple SD Gothic Neo', 'Noto Sans KR', monospace">
+  <defs><style>
+    .l{animation:show .01s backwards}
+    .l1{animation-delay:.2s}.l2{animation-delay:.9s}.l3{animation-delay:1.6s}.l4{animation-delay:2.3s}.l5{animation-delay:3s}
+    .cur{animation:blink 1s steps(2) infinite}
+    @keyframes show{from{opacity:0}to{opacity:0}}
+    @keyframes blink{50%{opacity:0}}
+  </style></defs>
+  <rect width="1280" height="240" rx="14" fill="#0d1117"/>
+  <circle cx="26" cy="24" r="7" fill="#ff5f57"/><circle cx="48" cy="24" r="7" fill="#febc2e"/><circle cx="70" cy="24" r="7" fill="#28c840"/>
+  <text x="640" y="29" font-size="14" fill="#3fb950" opacity=".55" text-anchor="middle">hklee@site: ~</text>
+  <g font-size="20" fill="#3fb950">
+    <text class="l l1" x="34" y="76"><tspan fill="#7ee787">$</tspan> whoami</text>
+    <text class="l l2" x="34" y="110" font-weight="700" fill="#56d364">Tech is a variable, principles are constants — <tspan font-weight="400" fill="#3fb950">learn fast, fix root causes with CS fundamentals.</tspan></text>
+    <text class="l l3" x="34" y="152"><tspan fill="#7ee787">$</tspan> cat can-do.txt</text>
+    <text class="l l4" x="34" y="186">From backend to infra, frontend and AI — I can build a service end to end.</text>
+    <text class="l l5" x="34" y="222"><tspan fill="#7ee787">$</tspan> <tspan class="cur">▍</tspan></text>
+  </g>
+</svg>

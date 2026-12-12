@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 118 36" width="118" height="36" font-family="-apple-system, 'Apple SD Gothic Neo', 'Noto Sans KR', sans-serif">
+<rect x="1" y="1" width="116" height="34" rx="17" fill="#fff" stroke="#2563eb" stroke-width="1.5"/>
+<svg x="8" y="5" width="26" height="26" viewBox="0 0 320 320">
+  
+  
+  <rect width="320" height="320" rx="64" fill="#ffffff"/>
+  <!-- All lettering is vector geometry, independent of installed fonts. -->
+  <g fill="none" stroke="#2563eb" stroke-width="17" stroke-linecap="square" stroke-linejoin="round">
+    <path d="M42 202V118L72 161L102 118V202"/>
+    <path d="M181 128C171 115 151 113 138 125C120 142 120 178 138 195C151 207 171 205 181 192" stroke-linecap="round"/>
+    <ellipse cx="231" cy="160" rx="29" ry="43"/>
+    <path d="M238 184L267 210" stroke-linecap="round"/>
+  </g>
+  <!-- A vivid, slightly asymmetric pen-like check over the Q. -->
+  <path d="M224 153L242 173L279 125" fill="none" stroke="#ff2525" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
+<text x="76.0" y="23.5" font-size="14" font-weight="700" fill="#2563eb" text-anchor="middle">바로가기 →</text>
+</svg>
