@@ -22,7 +22,7 @@
 <tr>
 <td width="33%"><a href="https://hklee.site/p/trusta-market"><img src="assets/trusta.svg" alt="Trusta-market (MSA 리드)"></a><br><b>Trusta-market (MSA 리드)</b><br>1,000 VU p95 34초 → 2.1초</td>
 <td width="33%"><a href="https://hklee.site/p/mcquiz"><img src="assets/mcquiz.svg" alt="MCQuiz"></a><br><a href="https://mcquiz.site"><img src="assets/mcquiz-go.svg" alt="mcquiz.site 바로가기" title="mcquiz.site" height="28" align="right"></a><b>MCQuiz</b><br>퀴즈 · MCP · 8,800문항</td>
-<td width="33%"><a href="https://hklee.site/p/profile-site"><img src="assets/hklee-site.svg" alt="hklee.site"></a><br><b>hklee.site</b><br>RAG 면접 챗봇 · 기록 325편</td>
+<td width="33%"><a href="https://hklee.site/p/profile-site"><img src="assets/hklee-site.svg" alt="hklee.site"></a><br><b>hklee.site</b><br>RAG 면접 챗봇 - 325개 문서 기반</td>
 </tr>
 </table>
 

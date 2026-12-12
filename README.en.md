@@ -22,7 +22,7 @@
 <tr>
 <td width="33%"><a href="https://hklee.site/p/trusta-market"><img src="assets/trusta.svg" alt="Trusta-market (MSA lead)"></a><br><b>Trusta-market (MSA lead)</b><br>1,000 VU p95 34s → 2.1s</td>
 <td width="33%"><a href="https://hklee.site/p/mcquiz"><img src="assets/mcquiz.svg" alt="MCQuiz"></a><br><a href="https://mcquiz.site"><img src="assets/mcquiz-go-en.svg" alt="mcquiz.site 바로가기" title="mcquiz.site" height="28" align="right"></a><b>MCQuiz</b><br>Quiz · MCP · 8,800 Qs</td>
-<td width="33%"><a href="https://hklee.site/p/profile-site"><img src="assets/hklee-site.svg" alt="hklee.site"></a><br><b>hklee.site</b><br>RAG interview bot · 325 docs</td>
+<td width="33%"><a href="https://hklee.site/p/profile-site"><img src="assets/hklee-site.svg" alt="hklee.site"></a><br><b>hklee.site</b><br>RAG interview bot - built on 325 docs</td>
 </tr>
 </table>
 
