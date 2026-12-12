@@ -22,14 +22,14 @@
 <tr>
 <td width="33%"><a href="https://hklee.site/p/trusta-market"><img src="assets/trusta.svg" alt="Trusta-market (MSA lead)"></a><br><b>Trusta-market (MSA lead)</b><br>1,000 VU p95 34s → 2.1s</td>
 <td width="33%"><a href="https://hklee.site/p/mcquiz"><img src="assets/mcquiz.svg" alt="MCQuiz"></a><br><a href="https://mcquiz.site"><img src="assets/mcquiz-go-en.svg" alt="mcquiz.site 바로가기" title="mcquiz.site" height="28" align="right"></a><b>MCQuiz</b><br>Quiz · MCP · 8,800 Qs</td>
-<td width="33%"><a href="https://hklee.site/p/profile-site"><img src="assets/hklee-site.svg" alt="hklee.site"></a><br><b>hklee.site</b><br>RAG interview bot - built on 325 docs</td>
+<td width="33%"><a href="https://hklee.site/p/profile-site"><img src="assets/hklee-site.svg" alt="hklee.site"></a><br><b>hklee.site</b><br>RAG interview bot - 325 docs</td>
 </tr>
 </table>
 
 ### Education · Certifications
 
 <table>
-<tr><td><b>Education</b></td><td>B.S., Artificial Intelligence & Business Administration (double major), graduated · GPA 4.03 / 4.5<br>Backend Architecture Bootcamp (advanced)<br>Data Structures · Algorithms · Databases · Computer Networks · Design Patterns · Operating Systems · Deep Learning</td></tr>
-<tr><td><b>Certifications</b></td><td>Engineer Information Processing · Big Data Analysis Engineer · AWS SAA-C03 · SQLD · ADsP · DAsP · Network Manager Level 2 · OPIc IH</td></tr>
+<tr><td><b>Education</b></td><td>B.S. in AI & Business Administration (double major) · GPA 4.03 / 4.5<br>Backend Architecture Bootcamp (advanced)<br>Data Structures · Algorithms · DB · Networks · Design Patterns · OS · Deep Learning</td></tr>
+<tr><td><b>Certifications</b></td><td>Engineer Information Processing · Big Data Analysis Engineer<br>AWS SAA-C03 · SQLD · ADsP · DAsP · Network Manager L2 · OPIc IH</td></tr>
 </table>
 
