@@ -29,7 +29,7 @@
 ### Education · Certifications
 
 <table>
-<tr><td><b>Education</b></td><td>B.S., Artificial Intelligence & Business Administration (double major), graduated · GPA 4.03 / 4.5</td></tr>
+<tr><td><b>Education</b></td><td>B.S., Artificial Intelligence & Business Administration (double major), graduated · GPA 4.03 / 4.5<br>Coursework: Data Structures · Algorithms · Databases · Computer Networks · Design Patterns<br>Self-study: Operating Systems · Deep Learning</td></tr>
 <tr><td><b>Certifications</b></td><td>Engineer Information Processing · Big Data Analysis Engineer · AWS SAA-C03 · SQLD · ADsP · DAsP · Network Manager Level 2 · OPIc IH</td></tr>
 </table>
 
